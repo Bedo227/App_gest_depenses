@@ -1,0 +1,5 @@
+{
+  "name": "ExpensiFy (Bilingual)",
+  "description": "A bilingual (English/French) expense tracker MVP with filtering, statistics, and local data persistence.",
+  "requestFramePermissions": []
+}
